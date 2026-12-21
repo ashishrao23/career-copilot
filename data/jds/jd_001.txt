@@ -1,0 +1,111 @@
+Data Science Intern (R&T)
+10451 Clay Road
+Houston, United States
+
+Posting Start Date:  11/11/26
+Field of Work:  IT / Technology
+Req Id:  809
+Data Science (Technology) Intern 
+
+Location: Houston, Texas 
+Department: Technology – Data Science 
+
+Position Overview 
+
+The Data Science (Technology) Intern will work alongside experienced data scientists and geoscientists to explore real-world applications of artificial intelligence and machine learning in the energy sector. 
+
+The intern will contribute to research and development projects involving seismic, well, and other subsurface datasets, gaining hands-on experience in data analysis, machine learning, and scientific computing. 
+
+Projects may involve emerging AI technologies, including deep learning, foundation models, multimodal learning, and agentic AI. The intern will work on well-defined research problems with guidance and mentorship from the Data Science team. 
+
+Responsibilities 
+
+Machine Learning & Data Science 
+
+Assist in developing, testing, and evaluating machine learning models for geoscience applications. 
+
+Apply existing machine learning techniques and explore new approaches to solving technical problems. 
+
+Support experiments involving deep learning, foundation models, and other emerging AI technologies. 
+
+Data Processing & Analysis 
+
+Assist with data preparation, cleaning, visualization, and quality control of seismic, well, and related datasets. 
+
+Develop Python scripts to support data analysis, preprocessing, and model evaluation. 
+
+Analyze experimental results and compare model performance against established baselines. 
+
+Research & Innovation 
+
+Review scientific publications and explore recent advances in machine learning and scientific AI. 
+
+Participate in research discussions and contribute ideas to ongoing projects. 
+
+Conduct experiments under the guidance of experienced researchers and document findings. 
+
+Visualization & Communication 
+
+Create plots, figures, and visualizations to illustrate data characteristics and model results. 
+
+Prepare short technical summaries and presentations communicating project progress and findings. 
+
+Present internship results to the Data Science team and other technical stakeholders. 
+
+Collaboration & Professional Development 
+
+Collaborate with data scientists, geoscientists, and software engineers on research activities. 
+
+Gain exposure to practical software development practices, including Git, documentation, and reproducible experiments. 
+
+Participate in technical discussions, team meetings, and knowledge-sharing activities. 
+
+Key Competencies 
+
+Analytical Thinking – Strong problem-solving skills, curiosity, and an interest in understanding complex technical problems. 
+
+Programming Skills – Working knowledge of Python and familiarity with common scientific computing or machine learning libraries. 
+
+Machine Learning Fundamentals – Understanding of basic machine learning concepts through coursework, academic research, or personal projects. 
+
+Communication – Ability to explain technical work clearly and communicate findings effectively. 
+
+Collaboration & Learning – Willingness to learn from experienced researchers, ask questions, and contribute to team activities. 
+
+Interest in Research – Enthusiasm for exploring emerging AI technologies and applying them to scientific challenges. 
+
+Qualifications 
+
+Required 
+
+Currently pursuing a Bachelor's, Master's, or PhD degree in Computer Science, Data Science, Applied Mathematics, Physics, Geophysics, Engineering, or a related technical field. 
+
+Experience programming in Python through coursework, research, or personal projects. 
+
+Basic understanding of machine learning, statistics, or numerical methods. 
+
+Familiarity with scientific computing tools such as NumPy, pandas, scikit-learn, or similar libraries. 
+
+Ability to work collaboratively and independently on assigned tasks with appropriate guidance. 
+
+Good written and verbal communication skills in English. 
+
+Preferred 
+
+Exposure to deep learning frameworks such as PyTorch or TensorFlow. 
+
+Interest in foundation models, generative AI, multimodal learning, or AI agents. 
+
+Experience with scientific computing, image processing, signal processing, or working with complex datasets. 
+
+Familiarity with geoscience or subsurface data is a plus but not required. 
+
+Experience using Git, Linux, cloud computing, or GPU computing through academic or personal projects. 
+
+Previous professional or internship experience is not required. We welcome candidates with strong technical fundamentals, intellectual curiosity, and a desire to apply AI and machine learning to real-world scientific problems. 
+
+ 
+
+TGS is an Equal Opportunity Employer. We do not discriminate on the basis of race, color, religion, sex (including pregnancy, sexual orientation, or gender identity), national origin, age, disability, genetic information, veteran status, or any other protected status under federal, state, or local law.
+
+We are committed to providing reasonable accommodations in our application process for individuals with disabilities. If you require an accommodation during the application or interview process, please contact us at hr@tgs.com.
